@@ -4,27 +4,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Profile Card</title>
-  <!-- Import Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="flex items-center justify-center min-h-screen bg-gray-100">
+<body class="flex items-center justify-center min-h-screen 
+             bg-gradient-to-r from-cyan-100 to-blue-100 
+             md:from-green-100 md:to-lime-100 
+             lg:from-yellow-100 lg:to-orange-100 
+             xl:from-purple-100 xl:to-pink-100">
 
-  <div class="bg-white shadow-lg rounded-lg p-8 max-w-md text-left">
-    <h1 class="text-3xl font-bold text-gray-900 tracking-wide mb-2">
+  <!-- Card -->
+  <div class="relative bg-white shadow-xl rounded-2xl p-8 max-w-md text-center 
+              transition transform hover:-translate-y-2 hover:shadow-2xl duration-300 
+              border border-gray-200
+              md:bg-green-200 lg:bg-yellow-200 xl:bg-purple-200">
+
+    <!-- Profile Picture -->
+    <img src="wp10186795.jpg" 
+         alt="Profile Picture" 
+         class="w-32 h-32 mx-auto rounded-full shadow-lg border-4 border-white -mt-20 mb-4 object-cover">
+
+    <!-- Name -->
+    <h1 class="text-2xl font-bold text-gray-900 tracking-wide mb-1
+               md:text-green-800 lg:text-yellow-800 xl:text-purple-800">
       Bello JohnPaul S.
     </h1>
-    <h3 class="text-lg italic text-gray-600 mb-4">
-      Lives in Balibago Lian Batangas
+    
+    <!-- Location -->
+    <h3 class="text-sm italic text-pink-600 mb-3
+               md:text-green-700 lg:text-orange-700 xl:text-pink-700">
+      🌍 Lives in Balibago Lian, Batangas
     </h3>
-    <p class="text-gray-900 font-semibold">
-      BS Information Technology Student at Batangas State University - Balayan Campus
+    
+    <!-- Short Info -->
+    <p class="text-gray-700 font-medium mb-4
+              md:text-green-900 lg:text-orange-900 xl:text-purple-900">
+      📚 BS Information Technology Student <br>
+      at Batangas State University - Balayan Campus
     </p>
-<br>
-  <p class="text-gray-900 font-semibold">
-    I am a passionate and dedicated individual pursuing a degree in Information Technology at Batangas State University - Balayan Campus. With a strong foundation in technology and a keen interest in software development, I am eager to contribute my skills and knowledge to real-world projects. I thrive in collaborative environments and am always looking for opportunities to learn and grow in the ever-evolving field of IT.
-  </p>
 
-  <img src="wp10186795.jpg" alt="Profile Picture" class="rounded-lg shadow-md">
+    <!-- About Me -->
+    <p class="text-gray-600 leading-relaxed mb-6 px-2
+              md:text-green-800 lg:text-orange-800 xl:text-purple-800">
+      I am a passionate and dedicated individual pursuing a degree in Information Technology. 
+      With a strong foundation in technology and a keen interest in software development, 
+      I aim to contribute my skills to real-world projects. 
+      I thrive in collaborative environments and continuously seek opportunities to grow.
+    </p>
+
+    <!-- Buttons -->
+    <div class="flex justify-center gap-4">
+      <a href="#" 
+         class="px-5 py-2 rounded-lg shadow font-semibold transition duration-300
+                bg-cyan-500 text-white hover:bg-cyan-600
+                md:bg-green-500 md:hover:bg-green-600
+                lg:bg-orange-500 lg:hover:bg-orange-600
+                xl:bg-purple-500 xl:hover:bg-purple-600">
+        ✉ Contact Me
+      </a>
+      
+    </div>
 
   </div>
 </body>
