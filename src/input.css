@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+@layer components {
+
+    .dado{
+        @apply "p-4 bg-gray-200 lg:bg-gray-300 xl:bg-gray-500 rounded-lg shadow">
+    }
+}
